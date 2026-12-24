@@ -319,7 +319,9 @@ window.SKZ_DATA = {
       ],
       tracks: [
         { id: 'gods-menu', album: 'GO LIVE (GO生) (Jun 2020)', title: "God's Menu (神메뉴)", mv: true, lore: true, url: 'https://www.youtube.com/watch?v=TQTlCHxyuu8', note: 'The defining K-pop anthem (585M+ views) with Changbin’s opening punch, Felix’s “5-star Michelin” line, and the “DU DU DU” knife-chop choreo.' },
+        { id: 'ta', album: 'GO LIVE (GO生) (Jun 2020)', title: 'TA (타)', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=GdRp2m2fJ_8', note: 'High-octane tribal-EDM B-side that regularly crashes Stray Kids’ rotating RUN IT World Tour encores.' },
         { id: 'back-door', album: 'IN LIFE (IN生) (Sep 2020)', title: 'Back Door', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=X-uJtV8ScYk', note: 'Direct visual sequel to God’s Menu—funky slap-bass groove, door-knock choreo, and “Hey, you wanna come in?” invite into the arena.' },
+        { id: 'haven', album: 'IN LIFE (IN生) (Sep 2020)', title: 'Haven', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=jmaOg2Im9qE', note: 'Euphoric stadium singalong (“Do whatever you want!”) appearing in the RUN IT World Tour rotating encore pool.' },
         { id: 'thunderous', album: 'NOEASY (Aug 2021)', title: 'Thunderous (소리꾼)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=EaswWiwMVs8', note: 'Fuses traditional Korean percussion and comic-book animation to obliterate the Sound Monster—100% locked into every tour setlist.' },
         { id: 'domino', album: 'NOEASY (Aug 2021)', title: 'DOMINO', mv: false, lore: false, linkLabel: 'Watch Dance Practice ↗', url: 'https://www.youtube.com/watch?v=Uo15XCE8RY4', note: 'Explosive B-side fan favorite whose chain-reaction choreography makes it a live concert staple.' },
         { id: 'red-lights', album: 'NOEASY (Aug 2021)', title: 'Red Lights (Bang Chan & Hyunjin)', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=k8Y6ZTjmCXs', note: 'Smoldering, theatrical unit smash (187M+ views) exploring creative obsession—revisited years later in ESCAPE.' },
@@ -354,7 +356,8 @@ window.SKZ_DATA = {
         { id: 'topline', album: '★★★★★ (5-STAR) (Jun 2023)', title: 'TOPLINE (Feat. Tiger JK)', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=b3GYcA7j5mg', note: 'Boom-bap hip-hop anthem featuring Korean hip-hop legend Tiger JK (100M+ views).' },
         { id: 'social-path', album: 'Social Path / 樂-STAR (Aug 2023)', title: 'Social Path (feat. LiSA)', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=M0c04xfBtyc', note: 'Blistering anime-rock collab with LiSA about sacrificing youth for your dream—staple encore singalong on the RUN IT tour.' },
         { id: 'megaverse', album: '樂-STAR (ROCK-STAR) (Nov 2023)', title: 'MEGAVERSE', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=JqwPCzJnYyY', note: 'Multiverse-shattering B-side showcase (161M+ views) where Tablo makes a cameo and SKZ tear open the portal to the ROCK-STAR universe.' },
-        { id: 'lalalala', album: '樂-STAR (ROCK-STAR) (Nov 2023)', title: 'LALALALA (락 (樂))', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=dBDkYofMUs4', note: 'First Billboard Hot 100 entry (374M+ views)—fuses phonk, rock guitars, and pirate-ship festival madness; performed in Festival Ver. on tour.' }
+        { id: 'lalalala', album: '樂-STAR (ROCK-STAR) (Nov 2023)', title: 'LALALALA (락 (樂))', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=dBDkYofMUs4', note: 'First Billboard Hot 100 entry (374M+ views)—fuses phonk, rock guitars, and pirate-ship festival madness; performed in Festival Ver. on tour.' },
+        { id: 'blind-spot', album: '樂-STAR (ROCK-STAR) (Nov 2023)', title: 'BLIND SPOT (사각지대)', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=Wx4hglGjwEs', note: 'Soaring rock-pop anthem about chasing the spotlight from the blind spot—emotional centerpiece of Act IV on the RUN IT World Tour.' }
       ]
     },
     {
@@ -369,7 +372,9 @@ window.SKZ_DATA = {
       tracks: [
         { id: 'chk-chk-boom', album: 'ATE (Jul 2024)', title: 'Chk Chk Boom', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=0P0aQreFs8w', note: 'Latin-infused hip-hop smash (223M+ views) featuring Hollywood Deadpool & Wolverine stars Ryan Reynolds and Hugh Jackman.' },
         { id: 'jjam', album: 'ATE (Jul 2024)', title: 'JJAM', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=7ytGFxD-FcI', note: 'Ghostbusters-flavored, slime-filled horror-comedy MV (96M+ views) with infectious rubbery synth hooks.' },
+        { id: 'i-like-it', album: 'ATE (Jul 2024)', title: 'I Like It', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=Oz7v7TP_-3k', note: 'Flirty, bouncy ATE fan-favorite B-side frequently pulled into the RUN IT World Tour rotating encore.' },
         { id: 'stray-kids-song', album: 'ATE (Jul 2024)', title: 'Stray Kids', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=kMxuLQWMOLc', note: 'Essential lore love letter—the MV walks straight through iconic sets from Hellevator, District 9, MIROH, and God’s Menu. RUN IT tour emotional anchor!' },
+        { id: 'slash', album: 'Deadpool & Wolverine OST (Jul 2024)', title: 'SLASH', mv: false, lore: false, linkLabel: 'Watch RUN IT Stage ↗', url: 'https://www.youtube.com/watch?v=55SGehW68yU', note: 'Razor-sharp rock-rap anthem from the Deadpool & Wolverine soundtrack—performed live with full band on the RUN IT World Tour!' },
         { id: 'walkin-on-water', album: 'SKZHOP HIPTAPE : 合 (HOP) (Dec 2024)', title: 'Walkin On Water', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=ovHoY8UBIu8', note: '90s boom-bap swagger meets Korean hanok courtyard visuals—celebrating turning every wave of doubt into their runway.' },
         {
           id: 'hop-solos',
@@ -416,14 +421,110 @@ window.SKZ_DATA = {
       ],
       tracks: [
         { id: 'ceremony', album: 'KARMA (Aug 2025)', title: 'CEREMONY', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=P7vBoGWoReg', note: 'Champions’ victory anthem (137M+ views) set in a futuristic stadium with a jaw-dropping surprise cameo from League of Legends legend Faker.' },
-        { id: 'bleep', album: 'KARMA (Aug 2025)', title: 'BLEEP (삐처리)', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=qS7OsvKqojg', note: 'Boom-bap album opener censoring out critics’ noise with literal bleep sound effects—huge crowd-hype moment on the RUN IT tour.' },
-        { id: 'creed', album: 'KARMA (Aug 2025)', title: 'CREED', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=y-rPpGpnSg0', note: 'Hard-hitting declaration of Stray Kids’ unshakable identity and a centerpiece of the RUN IT setlist.' },
+        { id: 'bleep', album: 'KARMA (Aug 2025)', title: 'BLEEP (삐처리)', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=qS7OsvKqojg', note: 'Boom-bap album opener censoring out critics’ noise with literal bleep sound effects—played in Act V during the Seoul RUN IT opening shows.' },
+        { id: 'creed', album: 'KARMA (Aug 2025)', title: 'CREED', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=y-rPpGpnSg0', note: 'Hard-hitting declaration of Stray Kids’ unshakable identity and Act III opener of the RUN IT setlist.' },
+        { id: 'in-my-head', album: 'KARMA (Aug 2025)', title: 'In My Head', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=jQ7W5A-wwKo', note: 'Cathartic pop-rock standout from KARMA kicking off the emotional Act IV stretch of the RUN IT World Tour.' },
+        { id: 'phoenix', album: 'KARMA (Aug 2025)', title: 'Phoenix', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=QZtn6ec0rH4', note: 'Rising-from-the-ashes stadium anthem performed while Stray Kids circle the crowd on moving carts during the RUN IT encore.' },
         { id: 'do-it', album: 'DO IT (Nov 2025)', title: 'Do It', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=NED7nev2ywQ', note: 'Relentless momentum anthem (152M+ views) performed in a riotous Festival Version on the RUN IT World Tour.' },
         { id: 'divine', album: 'DO IT (Nov 2025)', title: 'DIVINE (신선놀음)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=E8i32NXMxnc', note: 'Co-title track (103M+ views) channeling playful mythic immortals—instant fan favorite and live setlist highlight.' },
-        { id: 'run-it', album: 'THIS & THAT (Jun – Aug 2026)', title: 'RUN IT', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=Q7IFjVUUb_E', note: 'Title anthem of the 2026–2027 World Tour (76M+ views)—a full-throttle sprint declaring “all around the world we runnin’ day and night.”' },
-        { id: 'this-and-that', album: 'THIS & THAT (Aug 2026)', title: 'This & That', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=BZ4UzthYTss', note: 'Lead single of SKZ’s 9th consecutive Billboard 200 #1 (144M+ views)—playfully refusing to pick one box (“we can go fast, we can go slow, I got this and that”).' },
-        { id: 'after-you', album: 'THIS & THAT (Aug 2026)', title: 'After You', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=thHxtnJf9HA', note: 'Lush, fan-beloved B-side video featured in the emotional late stretch of the RUN IT tour setlist.' },
+        { id: 'run-it', album: 'THIS & THAT (Jun – Aug 2026)', title: 'RUN IT', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=Q7IFjVUUb_E', note: 'Title anthem of the 2026–2027 World Tour (76M+ views)—a full-throttle sprint closing the main set before the encore.' },
+        { id: 'this-and-that', album: 'THIS & THAT (Aug 2026)', title: 'This & That', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=BZ4UzthYTss', note: 'Lead single of SKZ’s 9th consecutive Billboard 200 #1 (144M+ views)—kicks off the Act V festival climax on the international RUN IT leg.' },
+        { id: 'i-do', album: 'THIS & THAT (Aug 2026)', title: 'I Do', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=8RQ19JTVsR4', note: 'Heartfelt THIS & THAT singalong performed with the live band during Act IV of the RUN IT World Tour.' },
+        { id: 'after-you', album: 'THIS & THAT (Aug 2026)', title: 'After You', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=thHxtnJf9HA', note: 'Lush, fan-beloved B-side video featured in the emotional encore stretch of the RUN IT tour setlist.' },
         { id: 'farming', album: 'THIS & THAT (Aug 2026)', title: 'FARMING', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=6CqeGHXXioU', note: 'Quirky, infectious THIS & THAT B-side video celebrating reaping the harvest of eight years of non-stop hustle.' }
+      ]
+    }
+  ],
+
+  runItSetlist: [
+    {
+      id: 'act-1',
+      label: 'Act I — Opening & Classics',
+      subtitle: 'Live band intro tearing straight from 5-STAR back to pre-debut Hellevator and the Clé trilogy.',
+      tag: 'w/ Live Band',
+      items: [
+        { num: '01', trackId: 'hall-of-fame', version: 'Live Band Opener' },
+        { num: '02', trackId: 'hellevator', version: 'w/ Live Band' },
+        { num: '03', trackId: 'district-9', version: 'w/ Live Band', cueAfter: 'Dancer’s Medley — MIROH • Levanter • I am YOU' },
+        { num: '04', trackId: 'side-effects', version: 'w/ Live Band' },
+        { num: '05', trackId: 'double-knot', version: 'w/ Live Band', cueAfter: 'MENT 1 — Opening Greeting & Roll Call' }
+      ]
+    },
+    {
+      id: 'act-2',
+      label: 'Act II — Mala Taste Icons',
+      subtitle: 'Back-to-back signature title tracks that defined Stray Kids’ explosive global takeover.',
+      tag: 'w/ Live Band',
+      items: [
+        { num: '06', trackId: 'back-door', version: 'w/ Live Band' },
+        { num: '07', trackId: 'maniac', version: 'w/ Live Band' },
+        { num: '08', trackId: 'gods-menu', version: 'w/ Live Band', cueAfter: 'VCR — Multiverse Interlude' }
+      ]
+    },
+    {
+      id: 'act-3',
+      label: 'Act III — Heavy Hitters',
+      subtitle: 'Maximum-impact rock, rap, and traditional percussion—including the Deadpool & Wolverine anthem SLASH.',
+      tag: 'w/ Live Band',
+      items: [
+        { num: '09', trackId: 'creed', version: 'w/ Live Band' },
+        { num: '10', trackId: 'slash', version: 'w/ Live Band' },
+        { num: '11', trackId: 'divine', version: 'w/ Live Band' },
+        { num: '12', trackId: 'thunderous', version: 'w/ Live Band', cueAfter: 'MENT 2 — Crowd Banter & Water Break' }
+      ]
+    },
+    {
+      id: 'act-4',
+      label: 'Act IV — Emotional Anthems',
+      subtitle: 'Soaring pop-rock vocals and massive lightstick-waving singalongs across KARMA, THIS & THAT, and ROCK-STAR.',
+      tag: 'w/ Live Band',
+      items: [
+        { num: '13', trackId: 'in-my-head', version: 'w/ Live Band' },
+        { num: '14', trackId: 'i-do', version: 'w/ Live Band' },
+        { num: '15', trackId: 'blind-spot', version: 'w/ Live Band', cueAfter: 'VCR — Into the Festival' }
+      ]
+    },
+    {
+      id: 'act-5',
+      label: 'Act V — Festival & Stadium Climax',
+      subtitle: 'Relentless festival-version bangers building all the way to the title anthem RUN IT.',
+      tag: 'Festival Climax',
+      items: [
+        { num: '16', trackId: 'this-and-that', version: 'Replaced BLEEP post-Aug 2026' },
+        { num: '17', trackId: 'do-it', version: 'Festival Ver.' },
+        { num: '18', trackId: 'lalalala', version: 'Festival Ver.' },
+        { num: '19', trackId: 'ceremony', version: 'Hip Hip Ver.', cueAfter: 'MENT 3 — Final Hype Speech' },
+        { num: '20', trackId: 'chk-chk-boom', version: 'w/ Live Band' },
+        { num: '21', trackId: 's-class', version: 'w/ Live Band' },
+        { num: '22', trackId: 'run-it', version: 'Main Set Closer', cueAfter: 'STAY CAM — Encore Fan Chants & Lightstick Wave' }
+      ]
+    },
+    {
+      id: 'encore',
+      label: 'Encore — Moving Carts & Stadium Singalongs',
+      subtitle: 'Stray Kids circle the venue up close on moving carts before turning the arena into a jump-along finale.',
+      tag: 'Encore',
+      items: [
+        { num: '23', trackId: 'stray-kids-song', version: 'On Moving Carts' },
+        { num: '24', trackId: 'phoenix', version: 'On Moving Carts', cueAfter: 'MENT 4 — Closing Messages & Group Photo' },
+        { num: '25', trackId: 'case-143', version: 'International Leg Addition' },
+        { num: '26', trackId: 'after-you', version: 'Encore Singalong' },
+        { num: '27', trackId: 'social-path', version: 'Encore Singalong' },
+        { num: '28', trackId: 'miroh', version: 'Final Stadium Closer' }
+      ]
+    },
+    {
+      id: 'rotating',
+      label: 'Rotating & Surprise Encore Pool',
+      subtitle: 'Bonus tracks swapped in depending on the city (plus Japan-leg exclusives like just a little, FATE & ALL IN).',
+      tag: 'Varies by Stop',
+      isBonus: true,
+      items: [
+        { num: '★', trackId: 'bleep', version: 'Seoul Act V / Rotating' },
+        { num: '★', trackId: 'i-like-it', version: 'Rotating Encore' },
+        { num: '★', trackId: 'haven', version: 'Rotating Encore' },
+        { num: '★', trackId: 'ta', version: 'Rotating Encore' },
+        { num: '★', trackId: 'topline', version: 'Rotating Encore' }
       ]
     }
   ],

@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const { members, loreActs, memberLoreArcs, glossary, theories, eras, lines } = window.SKZ_DATA;
+  const { members, loreActs, memberLoreArcs, glossary, theories, eras, runItSetlist = [], lines } = window.SKZ_DATA;
   const memberMap = Object.fromEntries(members.map(m => [m.id, m]));
 
   const STORAGE_SONGS = 'skz101_songs_v1';
@@ -8,12 +8,22 @@ document.addEventListener('DOMContentLoaded', () => {
   let learnedSongs = new Set(JSON.parse(localStorage.getItem(STORAGE_SONGS) || '[]'));
   let watchedMVs = new Set(JSON.parse(localStorage.getItem(STORAGE_MVS) || '[]'));
 
-  let activeEra = 'all';
+  let activeEra = 'runit';
+  let setlistOnly = false;
   let mvOnly = false;
   let loreOnly = false;
 
   const allTracks = eras.flatMap(e => e.tracks);
+  const trackMap = Object.fromEntries(allTracks.map(t => [t.id, t]));
   const allMVs = allTracks.filter(t => t.mv);
+
+  const coreSetlistIds = new Set(
+    runItSetlist.filter(sec => !sec.isBonus).flatMap(sec => sec.items.map(item => item.trackId))
+  );
+  const bonusSetlistIds = new Set(
+    runItSetlist.filter(sec => sec.isBonus).flatMap(sec => sec.items.map(item => item.trackId))
+  );
+  const allSetlistIds = new Set([...coreSetlistIds, ...bonusSetlistIds]);
 
   function saveState() {
     localStorage.setItem(STORAGE_SONGS, JSON.stringify([...learnedSongs]));
@@ -28,17 +38,37 @@ document.addEventListener('DOMContentLoaded', () => {
     window.__toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
   }
 
+  function getSetlistProgress() {
+    let done = 0;
+    coreSetlistIds.forEach(id => { if (learnedSongs.has(id)) done += 1; });
+    const total = coreSetlistIds.size;
+    return { done, total, pct: total ? Math.round((done / total) * 100) : 0 };
+  }
+
   function updateProgress() {
+    const sl = getSetlistProgress();
     const sc = learnedSongs.size;
     const st = allTracks.length;
     const mc = watchedMVs.size;
     const mt = allMVs.length;
 
-    document.getElementById('nav-song-count').textContent = `${sc}/${st}`;
+    const navEl = document.getElementById('nav-setlist-count');
+    if (navEl) navEl.textContent = `${sl.done}/${sl.total}`;
+
+    const homeSetlistStat = document.getElementById('home-setlist-stat');
+    const homeSetlistBar = document.getElementById('home-setlist-bar');
+    if (homeSetlistStat) homeSetlistStat.textContent = `${sl.done} / ${sl.total}`;
+    if (homeSetlistBar) homeSetlistBar.style.width = `${sl.pct}%`;
+
     document.getElementById('home-song-stat').textContent = `${sc} / ${st}`;
     document.getElementById('home-mv-stat').textContent = `${mc} / ${mt}`;
     document.getElementById('home-song-bar').style.width = `${st ? Math.round((sc / st) * 100) : 0}%`;
     document.getElementById('home-mv-bar').style.width = `${mt ? Math.round((mc / mt) * 100) : 0}%`;
+
+    const bannerStat = document.getElementById('setlist-banner-stat');
+    const bannerBar = document.getElementById('setlist-banner-bar');
+    if (bannerStat) bannerStat.textContent = `${sl.done} / ${sl.total} core songs (${sl.pct}%)`;
+    if (bannerBar) bannerBar.style.width = `${sl.pct}%`;
   }
 
   function switchTab(tabId, scrollToId, updateHash = true) {
@@ -263,13 +293,120 @@ document.addEventListener('DOMContentLoaded', () => {
     `).join('');
   }
 
+  function renderRunItSetlist(container) {
+    const sl = getSetlistProgress();
+    const filteredSections = runItSetlist
+      .map(sec => ({
+        ...sec,
+        items: sec.items
+          .map(item => ({ ...item, track: trackMap[item.trackId] }))
+          .filter(item => item.track && (!mvOnly || item.track.mv) && (!loreOnly || item.track.lore))
+      }))
+      .filter(sec => sec.items.length > 0);
+
+    const bannerHtml = `
+      <div class="setlist-banner">
+        <div>
+          <div class="setlist-banner-title">
+            <h2>Stray Kids World Tour &lt;RUN IT&gt; Setlist</h2>
+            <span class="badge badge-tour">2026–2027 Tour</span>
+          </div>
+          <p class="muted-sm">
+            Exact live show order updated through the late-2026 international stadium leg (5 Acts + Moving-Cart Encore + Rotating Encore Pool). Check off songs as you learn them—synced with your overall tracker!
+          </p>
+          <div class="setlist-banner-meta">
+            <span class="badge">${coreSetlistIds.size} Core Songs</span>
+            <span class="badge">${bonusSetlistIds.size} Rotating Encores</span>
+            <span class="badge badge-live">Full Live Band</span>
+          </div>
+        </div>
+        <div class="setlist-banner-progress">
+          <span class="eyebrow eyebrow-crimson" style="margin-bottom:2px;">Setlist Readiness</span>
+          <div class="progress-group">
+            <div class="progress-meta">
+              <span>Core Setlist Learned</span>
+              <strong id="setlist-banner-stat">${sl.done} / ${sl.total} core songs (${sl.pct}%)</strong>
+            </div>
+            <div class="progress-bar"><div id="setlist-banner-bar" class="progress-fill" style="width:${sl.pct}%;"></div></div>
+          </div>
+        </div>
+      </div>
+    `;
+
+    if (!filteredSections.length) {
+      container.innerHTML = bannerHtml + `<div class="card"><p class="muted-sm">No setlist tracks match the current sub-filters.</p></div>`;
+      return;
+    }
+
+    container.innerHTML = bannerHtml + filteredSections.map(sec => {
+      const doneInSec = sec.items.filter(item => learnedSongs.has(item.track.id)).length;
+      return `
+        <div class="era-block">
+          <div class="era-header">
+            <div class="era-title-row">
+              <h2>${sec.label}</h2>
+              <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                ${sec.tag ? `<span class="badge ${sec.isBonus ? 'badge-theory' : 'badge-crimson'}">${sec.tag}</span>` : ''}
+                <span class="badge">${doneInSec}/${sec.items.length} ready</span>
+              </div>
+            </div>
+            <p class="era-lore">${linkMemberMentions(sec.subtitle)}</p>
+          </div>
+          <div class="track-list">
+            ${sec.items.map(item => {
+              const t = item.track;
+              const isLearned = learnedSongs.has(t.id);
+              const isWatched = watchedMVs.has(t.id);
+              return `
+                <div class="track-row setlist-row ${isLearned ? 'learned' : ''}">
+                  <button class="check-btn ${isLearned ? 'checked' : ''}" data-song-toggle="${t.id}" aria-label="Mark ${t.title} learned">✓</button>
+                  <span class="setlist-num ${sec.isBonus ? 'bonus' : ''}">${item.num}</span>
+                  <div>
+                    <div class="track-title">
+                      <span>${linkMemberMentions(t.title)}</span>
+                      ${item.version ? `<span class="badge badge-live">${item.version}</span>` : ''}
+                      ${t.lore ? '<span class="badge badge-canon">Lore</span>' : ''}
+                      ${t.mv ? '<span class="badge badge-crimson">MV</span>' : ''}
+                      ${t.warning ? `<span class="badge badge-warn">⚠️ ${t.warning}</span>` : ''}
+                    </div>
+                    <div class="setlist-album">${t.album}</div>
+                    <div class="track-note">${linkMemberMentions(t.note)}</div>
+                  </div>
+                  <div class="track-actions">
+                    ${t.url ? `<a class="mv-link" href="${t.url}" target="_blank" rel="noopener">${t.linkLabel || (t.mv ? 'Watch MV ↗' : 'Listen ↗')}</a>` : ''}
+                    ${t.mv ? `<button class="mv-check ${isWatched ? 'watched' : ''}" data-mv-toggle="${t.id}">${isWatched ? '✓ Watched' : 'Mark Watched'}</button>` : ''}
+                  </div>
+                </div>
+                ${item.cueAfter ? `<div class="stage-cue">${item.cueAfter}</div>` : ''}
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
   function renderMusic() {
     const container = document.getElementById('music-container');
+    const setlistToggle = document.getElementById('toggle-setlist-only');
+    if (setlistToggle) {
+      setlistToggle.classList.toggle('hidden', activeEra === 'runit');
+    }
+
+    if (activeEra === 'runit') {
+      renderRunItSetlist(container);
+      return;
+    }
+
     const filteredEras = eras
       .filter(e => activeEra === 'all' || e.id === activeEra)
       .map(e => ({
         ...e,
-        tracks: e.tracks.filter(t => (!mvOnly || t.mv) && (!loreOnly || t.lore))
+        tracks: e.tracks.filter(t =>
+          (!setlistOnly || allSetlistIds.has(t.id)) &&
+          (!mvOnly || t.mv) &&
+          (!loreOnly || t.lore)
+        )
       }))
       .filter(e => e.tracks.length > 0);
 
@@ -314,12 +451,16 @@ document.addEventListener('DOMContentLoaded', () => {
             ${grp.tracks.map(t => {
               const isLearned = learnedSongs.has(t.id);
               const isWatched = watchedMVs.has(t.id);
+              const isCoreTour = coreSetlistIds.has(t.id);
+              const isBonusTour = !isCoreTour && bonusSetlistIds.has(t.id);
               return `
                 <div class="track-row ${isLearned ? 'learned' : ''}">
                   <button class="check-btn ${isLearned ? 'checked' : ''}" data-song-toggle="${t.id}" aria-label="Mark ${t.title} learned">✓</button>
                   <div>
                     <div class="track-title">
                       <span>${linkMemberMentions(t.title)}</span>
+                      ${isCoreTour ? '<span class="badge badge-tour">★ RUN IT Setlist</span>' : ''}
+                      ${isBonusTour ? '<span class="badge badge-theory">★ RUN IT Encore</span>' : ''}
                       ${t.lore ? '<span class="badge badge-canon">Lore</span>' : ''}
                       ${t.mv ? '<span class="badge badge-crimson">MV</span>' : ''}
                       ${t.warning ? `<span class="badge badge-warn">⚠️ ${t.warning}</span>` : ''}
@@ -388,6 +529,12 @@ document.addEventListener('DOMContentLoaded', () => {
     `).join('');
   }
 
+  function setEraFilter(eraId) {
+    activeEra = eraId;
+    document.querySelectorAll('[data-era-filter]').forEach(p => p.classList.toggle('active', p.dataset.eraFilter === eraId));
+    renderMusic();
+  }
+
   // Event delegation
   document.addEventListener('click', (e) => {
     const speakBtn = e.target.closest('[data-speak-kr]');
@@ -401,15 +548,24 @@ document.addEventListener('DOMContentLoaded', () => {
     if (tabBtn) { switchTab(tabBtn.dataset.tab); return; }
 
     const jumpBtn = e.target.closest('[data-tab-jump]');
-    if (jumpBtn) { switchTab(jumpBtn.dataset.tabJump); return; }
+    if (jumpBtn) {
+      if (jumpBtn.dataset.eraJump) setEraFilter(jumpBtn.dataset.eraJump);
+      switchTab(jumpBtn.dataset.tabJump);
+      return;
+    }
 
     const skzooJump = e.target.closest('[data-jump-skzoo]');
     if (skzooJump) { switchTab('fandom', skzooJump.dataset.jumpSkzoo || 'skzoo-section'); return; }
 
     const eraPill = e.target.closest('[data-era-filter]');
     if (eraPill) {
-      activeEra = eraPill.dataset.eraFilter;
-      document.querySelectorAll('[data-era-filter]').forEach(p => p.classList.toggle('active', p === eraPill));
+      setEraFilter(eraPill.dataset.eraFilter);
+      return;
+    }
+
+    if (e.target.id === 'toggle-setlist-only') {
+      setlistOnly = !setlistOnly;
+      e.target.classList.toggle('active', setlistOnly);
       renderMusic();
       return;
     }

@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=1" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
 
@@ -35,11 +35,11 @@
           <span class="spotify-dot"></span>
           <span>Spotify ↗</span>
         </a>
-        <div class="nav-progress-pill">
-          <span>Prep:</span>
-          <strong id="nav-song-count">0/0</strong>
+        <button type="button" class="nav-progress-pill" data-tab-jump="music" data-era-jump="runit" title="Jump to RUN IT Tour Setlist">
+          <span>RUN IT:</span>
+          <strong id="nav-setlist-count">0/0</strong>
           <span>songs</span>
-        </div>
+        </button>
       </div>
     </div>
   </header>
@@ -56,7 +56,7 @@
             <strong>Self-Produced Stadium Force:</strong> Built by 3RACHA from the ground up, <em>RUN IT</em> celebrates eight years of breaking molds—from <em>Hellevator</em> and <em>District 9</em> to nine consecutive Billboard 200 #1 albums through <em>KARMA</em>, <em>DO IT</em>, and <em>THIS &amp; THAT</em>.
           </p>
           <div class="btn-row">
-            <button class="btn btn-primary" data-tab-jump="music">Open Setlist Tracker</button>
+            <button class="btn btn-primary" data-tab-jump="music" data-era-jump="runit">Open RUN IT Setlist</button>
             <button class="btn" data-tab-jump="lore">Read Lore Summary</button>
             <button class="btn" data-tab-jump="fandom">Meet SKZOO &amp; Lines</button>
           </div>
@@ -67,16 +67,23 @@
             <span class="eyebrow">Your Tour Prep Progress</span>
             <h3>Ready for the Stadium?</h3>
             <p class="muted-sm">
-              Check off songs and must-watch MVs in the Music tab. Your progress saves automatically in this browser.
+              Check off songs in exact RUN IT concert order and track must-watch MVs. Progress saves automatically in this browser.
             </p>
           </div>
           <div>
             <div class="progress-group">
               <div class="progress-meta">
-                <span>Must-Know Songs</span>
+                <span>★ RUN IT Core Setlist</span>
+                <strong id="home-setlist-stat">0 / 0</strong>
+              </div>
+              <div class="progress-bar"><div id="home-setlist-bar" class="progress-fill"></div></div>
+            </div>
+            <div class="progress-group">
+              <div class="progress-meta">
+                <span>All Must-Know Songs</span>
                 <strong id="home-song-stat">0 / 0</strong>
               </div>
-              <div class="progress-bar"><div id="home-song-bar" class="progress-fill"></div></div>
+              <div class="progress-bar"><div id="home-song-bar" class="progress-fill muted-fill"></div></div>
             </div>
             <div class="progress-group">
               <div class="progress-meta">
@@ -148,17 +155,19 @@
       <div class="music-top">
         <div>
           <span class="eyebrow">RUN IT Setlist &amp; Video Hub</span>
-          <h1>Music, MVs &amp; Easter Eggs</h1>
-          <p class="lead">Check off tracks as you learn them and toggle MVs as you watch them. Every era highlights RUN IT tour staples, solo/unit videos, and lore callbacks.</p>
+          <h1>RUN IT Tour Setlist &amp; Music</h1>
+          <p class="lead">Prep in exact <strong>RUN IT World Tour</strong> show order or browse by era. Check off tracks as you learn them and toggle MVs as you watch them.</p>
         </div>
         <div class="btn-row" style="margin-top:0;">
-          <a class="btn btn-primary" href="https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE" target="_blank" rel="noopener">Open on Spotify ↗</a>
+          <a class="btn btn-primary" href="https://music.apple.com/us/playlist/stray-kids-run-it-tour-set-list/pl.9e5c3cbca2ad46dc9e0f68297564feab" target="_blank" rel="noopener">Apple Music Setlist ↗</a>
+          <a class="btn" href="https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE" target="_blank" rel="noopener">Spotify ↗</a>
           <a class="btn" href="https://www.youtube.com/@StrayKids" target="_blank" rel="noopener">Official SKZ YouTube ↗</a>
         </div>
       </div>
 
       <div class="filter-bar" id="era-filters">
-        <button class="pill active" data-era-filter="all">All Eras</button>
+        <button class="pill pill-setlist active" data-era-filter="runit">★ RUN IT Setlist (Show Order)</button>
+        <button class="pill" data-era-filter="all">All Eras</button>
         <button class="pill" data-era-filter="iam">Act I: Origin &amp; I am</button>
         <button class="pill" data-era-filter="cle">Act II: Clé Trilogy</button>
         <button class="pill" data-era-filter="golive">Act III: GO LIVE &amp; NOEASY</button>
@@ -168,6 +177,7 @@
         <button class="pill" data-era-filter="karma26">Act IV: KARMA, DO IT &amp; THIS &amp; THAT</button>
       </div>
       <div class="filter-bar sub-filters">
+        <button class="pill hidden" id="toggle-setlist-only">★ RUN IT Tour Songs Only</button>
         <button class="pill" id="toggle-mv-only">Must-Watch MVs Only</button>
         <button class="pill" id="toggle-lore-only">Lore &amp; Easter Eggs Only</button>
       </div>
@@ -276,7 +286,7 @@
 
   <div id="toast" class="toast">Copied to clipboard</div>
 
-  <script src="data.js?v=1"></script>
-  <script src="app.js?v=1"></script>
+  <script src="data.js?v=2"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>
