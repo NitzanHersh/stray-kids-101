@@ -14,7 +14,7 @@ window.SKZ_DATA = {
       photo: 'images/members/bangchan.jpg',
       skzoo: {
         name: 'Wolf Chan', kr: '울프찬', pronounce: 'Woolf-chahn', animal: 'Grey Wolf',
-        img: 'images/skzoo/wolfchan.png',
+        img: 'images/skzoo/wolfchan.png?v=4',
         desc: 'Warm grey-and-white wolf with crescent-smile eyes, dimples, and pack-leader comfort.'
       }
     },
@@ -32,7 +32,7 @@ window.SKZ_DATA = {
       photo: 'images/members/leeknow.jpg',
       skzoo: {
         name: 'Leebit', kr: '리빗', pronounce: 'Lee-bit', animal: 'White Rabbit',
-        img: 'images/skzoo/leebit.png',
+        img: 'images/skzoo/leebit.png?v=4',
         desc: 'Snow-white bunny wearing a signature mischievous side-smirk and tall upright ears.'
       }
     },
@@ -50,7 +50,7 @@ window.SKZ_DATA = {
       photo: 'images/members/changbin.jpg',
       skzoo: {
         name: 'DWAEKKI', kr: '돼끼', pronounce: 'Dweh-kkee', animal: 'Pig-Rabbit',
-        img: 'images/skzoo/dwaekki.png',
+        img: 'images/skzoo/dwaekki.png?v=4',
         desc: 'Pastel pink pig-rabbit hybrid (dwaeji + tokki) with tall bunny ears and a round pig snout.'
       }
     },
@@ -68,7 +68,7 @@ window.SKZ_DATA = {
       photo: 'images/members/hyunjin.jpg',
       skzoo: {
         name: 'Jiniret', kr: '지니렛', pronounce: 'Jee-nee-ret', animal: 'Snow Ferret',
-        img: 'images/skzoo/jiniret.png',
+        img: 'images/skzoo/jiniret.png?v=4',
         desc: 'Sleek cream-white ferret complete with Hyunjin’s signature mole beneath the left eye.'
       }
     },
@@ -86,7 +86,7 @@ window.SKZ_DATA = {
       photo: 'images/members/han.jpg',
       skzoo: {
         name: 'HAN QUOKKA', kr: '한쿼카', pronounce: 'Hahn Kwok-kah', animal: 'Quokka',
-        img: 'images/skzoo/hanquokka.png',
+        img: 'images/skzoo/hanquokka.png?v=4',
         desc: 'Caramel-brown smiling quokka with famously round stuffed cheeks and sunny charm.'
       }
     },
@@ -104,7 +104,7 @@ window.SKZ_DATA = {
       photo: 'images/members/felix.jpg',
       skzoo: {
         name: 'BbokAri', kr: '뽁아리', pronounce: 'Bbok-ah-ree', animal: 'Yellow Chick',
-        img: 'images/skzoo/bbokari.png',
+        img: 'images/skzoo/bbokari.png?v=4',
         desc: 'Sunny yellow baby chick (Yongbok + byeongari) with tiny cheek freckles and long lashes.'
       }
     },
@@ -122,7 +122,7 @@ window.SKZ_DATA = {
       photo: 'images/members/seungmin.jpg',
       skzoo: {
         name: 'PuppyM', kr: '퍼피엠', pronounce: 'Puh-pee-em', animal: 'Cream Puppy',
-        img: 'images/skzoo/puppym.png',
+        img: 'images/skzoo/puppym.png?v=4',
         desc: 'Floppy-eared cream puppy with big innocent eyes that hide top-tier savage wit.'
       }
     },
@@ -140,7 +140,7 @@ window.SKZ_DATA = {
       photo: 'images/members/in.jpg',
       skzoo: {
         name: 'FoxI.Ny', kr: '폭시니', pronounce: 'Fok-shee-nee', animal: 'Fennec Fox',
-        img: 'images/skzoo/foxiny.png',
+        img: 'images/skzoo/foxiny.png?v=4',
         desc: 'Pale desert fennec fox with giant pointed ears and crescent smiling eyes.'
       }
     }
