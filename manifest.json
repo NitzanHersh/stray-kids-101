@@ -4,8 +4,8 @@
   "description": "Your 2026–2027 World Tour prep guide to Stray Kids: members, official SKZ-Verse lore, setlist tracker, SKZOO, and STAY culture.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0B101B",
-  "theme_color": "#0B101B",
+  "background_color": "#F3EFE6",
+  "theme_color": "#0E0E10",
   "icons": [
     {
       "src": "images/icon.svg",

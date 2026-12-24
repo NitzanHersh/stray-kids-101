@@ -55,8 +55,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const navEl = document.getElementById('nav-setlist-count');
     if (navEl) navEl.textContent = `${sl.done}/${sl.total}`;
 
+    const homeSetlistPct = document.getElementById('home-setlist-pct');
     const homeSetlistStat = document.getElementById('home-setlist-stat');
     const homeSetlistBar = document.getElementById('home-setlist-bar');
+    if (homeSetlistPct) homeSetlistPct.textContent = `${sl.pct}%`;
     if (homeSetlistStat) homeSetlistStat.textContent = `${sl.done} / ${sl.total}`;
     if (homeSetlistBar) homeSetlistBar.style.width = `${sl.pct}%`;
 
@@ -90,7 +92,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function avatarImgHtml(m) {
     const initials = m.name.slice(0, 2).toUpperCase();
-    return `<img src="${m.photo}" alt="${m.name}" referrerpolicy="no-referrer" onerror="this.replaceWith(document.createTextNode('${initials}'));" />`;
+    return `<img src="${m.photo}" alt="${m.name}" onerror="this.replaceWith(document.createTextNode('${initials}'));" />`;
   }
 
   let cachedVoices = [];
@@ -150,12 +152,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function renderMembers() {
     const grid = document.getElementById('member-roster');
-    grid.innerHTML = members.map(m => `
+    grid.innerHTML = members.map((m, i) => `
       <article class="member-card" id="member-${m.id}">
         <div class="member-photo-wrap">
-          <img class="member-photo" src="${m.photo}" alt="${m.name}" referrerpolicy="no-referrer"
+          <img class="member-photo" src="${m.photo}" alt="${m.name}"
                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
           <div class="member-monogram" style="display:none;">${m.name.slice(0, 2).toUpperCase()}</div>
+          <span class="member-idx-tag">0${i + 1}</span>
           <button class="member-skzoo-chip" data-jump-skzoo="skzoo-${m.id}" title="View ${m.skzoo.name}">
             <img class="mini-mascot" src="${m.skzoo.img}" alt="${m.skzoo.name}" />
             <span>${m.skzoo.name}</span>
@@ -635,7 +638,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     tooltip.innerHTML = `
       <div class="mt-header">
-        <img class="mt-photo" src="${m.photo}" alt="${m.name}" referrerpolicy="no-referrer" />
+        <img class="mt-photo" src="${m.photo}" alt="${m.name}" />
         <div style="min-width:0; flex:1;">
           <div class="mt-title-row">
             <span class="mt-name">${m.name}</span>

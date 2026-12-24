@@ -3,32 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0B101B" />
+  <meta name="theme-color" content="#F3EFE6" />
+  <meta name="description" content="Streetwear tour zine & RUN IT World Tour prep guide to Stray Kids: exact show-order setlist tracker, fun facts, all 8 members, SKZ-Verse lore, and SKZOO mascots." />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="STRAY KIDS 101" />
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="images/icon.svg" />
-  <title>STRAY KIDS 101 // RUN IT Tour Prep</title>
+  <title>STRAY KIDS 101 // RUN IT Tour Zine</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
 
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <span class="brand-dot"></span>
-        STRAY KIDS 101 <span class="sub">// RUN IT</span>
+        <span class="brand-title">STRAY KIDS</span>
+        <span class="brand-stamp">101</span>
+        <span class="sub">RUN IT // ZINE</span>
       </div>
       <nav class="nav-tabs" aria-label="Main sections">
-        <button class="nav-btn active" data-tab="home">Home</button>
-        <button class="nav-btn" data-tab="lore">Lore</button>
-        <button class="nav-btn" data-tab="music">Music &amp; MVs</button>
-        <button class="nav-btn" data-tab="fandom">Fandom &amp; SKZOO</button>
+        <button class="nav-btn active" data-tab="home"><span class="nav-idx">01</span>Home</button>
+        <button class="nav-btn" data-tab="lore"><span class="nav-idx">02</span>Lore</button>
+        <button class="nav-btn" data-tab="music"><span class="nav-idx">03</span>Setlist &amp; Music</button>
+        <button class="nav-btn" data-tab="fandom"><span class="nav-idx">04</span>Fandom &amp; SKZOO</button>
       </nav>
       <div class="topbar-right">
         <a class="nav-spotify-pill" href="https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE" target="_blank" rel="noopener">
@@ -36,9 +38,8 @@
           <span>Spotify ↗</span>
         </a>
         <button type="button" class="nav-progress-pill" data-tab-jump="music" data-era-jump="runit" title="Jump to RUN IT Tour Setlist">
-          <span>RUN IT:</span>
+          <span>SETLIST</span>
           <strong id="nav-setlist-count">0/0</strong>
-          <span>songs</span>
         </button>
       </div>
     </div>
@@ -50,27 +51,36 @@
     <section id="tab-home" class="tab-panel active">
       <div class="hero-grid">
         <div class="card hero-card">
-          <span class="eyebrow">2026–2027 World Tour Prep Guide • Tour Concept</span>
-          <h1>STRAY KIDS 101: Step Out &amp; Run It</h1>
+          <div class="poster-meta-strip">
+            <span>ISSUE 08 — WORLD TOUR EDITION</span>
+            <span>SEOUL • GLOBAL STADIUMS • 2026–2027</span>
+          </div>
+          <h1>STEP OUT &amp; RUN IT:<br />STRAY KIDS 101</h1>
           <p class="lead">
             <strong>Self-Produced Stadium Force:</strong> Built by 3RACHA from the ground up, <em>RUN IT</em> celebrates eight years of breaking molds—from <em>Hellevator</em> and <em>District 9</em> to nine consecutive Billboard 200 #1 albums through <em>KARMA</em>, <em>DO IT</em>, and <em>THIS &amp; THAT</em>.
           </p>
           <div class="btn-row">
-            <button class="btn btn-primary" data-tab-jump="music" data-era-jump="runit">Open RUN IT Setlist</button>
-            <button class="btn" data-tab-jump="lore">Read Lore Summary</button>
-            <button class="btn" data-tab-jump="fandom">Meet SKZOO &amp; Lines</button>
+            <button class="btn btn-primary" data-tab-jump="music" data-era-jump="runit">Open RUN IT Setlist →</button>
+            <button class="btn" data-tab-jump="lore">Read Lore Dossier</button>
+            <button class="btn" data-tab-jump="fandom">SKZOO &amp; Stay Culture</button>
           </div>
         </div>
 
-        <div class="card progress-card">
-          <div>
-            <span class="eyebrow">Your Tour Prep Progress</span>
-            <h3>Ready for the Stadium?</h3>
-            <p class="muted-sm">
-              Check off songs in exact RUN IT concert order and track must-watch MVs. Progress saves automatically in this browser.
-            </p>
+        <aside class="card progress-card ticket-stub" aria-label="Tour Prep Ticket Pass">
+          <div class="ticket-head">
+            <div>
+              <span class="ticket-serial">ADMIT ONE // PASS № 325-08</span>
+              <h3>TOUR PREP CHECKLIST</h3>
+            </div>
+            <div class="ticket-pct-wrap">
+              <strong id="home-setlist-pct">0%</strong>
+              <span>READY</span>
+            </div>
           </div>
-          <div>
+          <p class="muted-sm">
+            Check off songs in exact RUN IT concert order and track must-watch MVs. Saves automatically in your browser.
+          </p>
+          <div class="ticket-meters">
             <div class="progress-group">
               <div class="progress-meta">
                 <span>★ RUN IT Core Setlist</span>
@@ -93,16 +103,20 @@
               <div class="progress-bar"><div id="home-mv-bar" class="progress-fill secondary"></div></div>
             </div>
           </div>
-        </div>
+          <div class="ticket-barcode-row" aria-hidden="true">
+            <div class="ticket-barcode"></div>
+            <span class="ticket-code-text">SKZ-RUN-IT-2026</span>
+          </div>
+        </aside>
       </div>
 
       <div class="section">
         <div class="section-header">
           <div>
-            <span class="eyebrow">The Crew (Oldest to Youngest)</span>
+            <span class="eyebrow">01 // The Lineup — Oldest to Youngest</span>
             <h2>Meet the 8 Members</h2>
           </div>
-          <span class="muted-sm">Click any SKZOO badge to jump to the mascots</span>
+          <span class="muted-sm">Click any SKZOO sticker to jump to the mascots</span>
         </div>
         <div id="member-roster" class="member-grid"></div>
       </div>
@@ -286,7 +300,7 @@
 
   <div id="toast" class="toast">Copied to clipboard</div>
 
-  <script src="data.js?v=4"></script>
-  <script src="app.js?v=4"></script>
+  <script src="data.js?v=5"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
