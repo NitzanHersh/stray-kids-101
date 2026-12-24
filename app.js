@@ -371,6 +371,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>
                     <div class="setlist-album">${t.album}</div>
                     <div class="track-note">${linkMemberMentions(t.note)}</div>
+                    ${t.funFact ? `<div class="track-funfact"><span class="funfact-label">Fun Fact</span><span>${linkMemberMentions(t.funFact)}</span></div>` : ''}
                   </div>
                   <div class="track-actions">
                     ${t.url ? `<a class="mv-link" href="${t.url}" target="_blank" rel="noopener">${t.linkLabel || (t.mv ? 'Watch MV ↗' : 'Listen ↗')}</a>` : ''}
@@ -466,6 +467,7 @@ document.addEventListener('DOMContentLoaded', () => {
                       ${t.warning ? `<span class="badge badge-warn">⚠️ ${t.warning}</span>` : ''}
                     </div>
                     <div class="track-note">${linkMemberMentions(t.note)}</div>
+                    ${t.funFact ? `<div class="track-funfact"><span class="funfact-label">Fun Fact</span><span>${linkMemberMentions(t.funFact)}</span></div>` : ''}
                     ${t.soloMvs && t.soloMvs.length ? `
                       <div class="solo-mv-grid">
                         ${t.soloMvs.map(s => `<a class="solo-mv-chip" href="${s.url}" target="_blank" rel="noopener" ${s.memberId ? `data-member-id="${s.memberId}"` : ''}><strong>${s.title}</strong> <span>(${s.member})</span> ↗</a>`).join('')}

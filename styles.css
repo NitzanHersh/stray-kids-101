@@ -750,6 +750,32 @@ h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; }
 
 .track-title { font-weight: 700; font-size: 0.95rem; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .track-note { font-size: 0.85rem; color: var(--text-muted); margin-top: 4px; }
+.track-funfact {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: rgba(212, 175, 55, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  border-left: 2.5px solid rgba(212, 175, 55, 0.65);
+  font-size: 0.81rem;
+  line-height: 1.5;
+  color: #CBD5E1;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.funfact-label {
+  flex-shrink: 0;
+  font-size: 0.66rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #FDE68A;
+  background: rgba(212, 175, 55, 0.15);
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  padding: 1px 6px;
+  border-radius: 5px;
+}
 .solo-mv-grid {
   display: flex;
   flex-wrap: wrap;
