@@ -1,0 +1,17 @@
+{
+  "name": "STRAY KIDS 101 // RUN IT",
+  "short_name": "SKZ 101",
+  "description": "Your 2026–2027 World Tour prep guide to Stray Kids: members, official SKZ-Verse lore, setlist tracker, SKZOO, and STAY culture.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B101B",
+  "theme_color": "#0B101B",
+  "icons": [
+    {
+      "src": "images/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

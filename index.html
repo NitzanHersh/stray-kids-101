@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B101B" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="STRAY KIDS 101" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="images/icon.svg" />
+  <title>STRAY KIDS 101 // RUN IT Tour Prep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        STRAY KIDS 101 <span class="sub">// RUN IT</span>
+      </div>
+      <nav class="nav-tabs" aria-label="Main sections">
+        <button class="nav-btn active" data-tab="home">Home</button>
+        <button class="nav-btn" data-tab="lore">Lore</button>
+        <button class="nav-btn" data-tab="music">Music &amp; MVs</button>
+        <button class="nav-btn" data-tab="fandom">Fandom &amp; SKZOO</button>
+      </nav>
+      <div class="topbar-right">
+        <a class="nav-spotify-pill" href="https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE" target="_blank" rel="noopener">
+          <span class="spotify-dot"></span>
+          <span>Spotify ↗</span>
+        </a>
+        <div class="nav-progress-pill">
+          <span>Prep:</span>
+          <strong id="nav-song-count">0/0</strong>
+          <span>songs</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- HOME TAB -->
+    <section id="tab-home" class="tab-panel active">
+      <div class="hero-grid">
+        <div class="card hero-card">
+          <span class="eyebrow">2026–2027 World Tour Prep Guide • Tour Concept</span>
+          <h1>STRAY KIDS 101: Step Out &amp; Run It</h1>
+          <p class="lead">
+            <strong>Self-Produced Stadium Force:</strong> Built by 3RACHA from the ground up, <em>RUN IT</em> celebrates eight years of breaking molds—from <em>Hellevator</em> and <em>District 9</em> to nine consecutive Billboard 200 #1 albums through <em>KARMA</em>, <em>DO IT</em>, and <em>THIS &amp; THAT</em>.
+          </p>
+          <div class="btn-row">
+            <button class="btn btn-primary" data-tab-jump="music">Open Setlist Tracker</button>
+            <button class="btn" data-tab-jump="lore">Read Lore Summary</button>
+            <button class="btn" data-tab-jump="fandom">Meet SKZOO &amp; Lines</button>
+          </div>
+        </div>
+
+        <div class="card progress-card">
+          <div>
+            <span class="eyebrow">Your Tour Prep Progress</span>
+            <h3>Ready for the Stadium?</h3>
+            <p class="muted-sm">
+              Check off songs and must-watch MVs in the Music tab. Your progress saves automatically in this browser.
+            </p>
+          </div>
+          <div>
+            <div class="progress-group">
+              <div class="progress-meta">
+                <span>Must-Know Songs</span>
+                <strong id="home-song-stat">0 / 0</strong>
+              </div>
+              <div class="progress-bar"><div id="home-song-bar" class="progress-fill"></div></div>
+            </div>
+            <div class="progress-group">
+              <div class="progress-meta">
+                <span>Essential MVs Watched</span>
+                <strong id="home-mv-stat">0 / 0</strong>
+              </div>
+              <div class="progress-bar"><div id="home-mv-bar" class="progress-fill secondary"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">The Crew (Oldest to Youngest)</span>
+            <h2>Meet the 8 Members</h2>
+          </div>
+          <span class="muted-sm">Click any SKZOO badge to jump to the mascots</span>
+        </div>
+        <div id="member-roster" class="member-grid"></div>
+      </div>
+    </section>
+
+    <!-- LORE TAB -->
+    <section id="tab-lore" class="tab-panel">
+      <span class="eyebrow">Official Storyline &amp; Multiverse</span>
+      <h1>The SKZ-Verse Lore Timeline</h1>
+      <p class="lead">
+        Stray Kids weave an interconnected multiverse across trailers, music videos, and album prologues—from escaping the conformity facility of <strong>District 9</strong> and riding the <strong>Hellevator</strong> through color-coded timelines, to shattering the padlock of <strong>ODDINARY</strong> and expanding into the <strong>MEGAVERSE</strong>.
+      </p>
+
+      <div class="section">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Chronological Arc</span>
+            <h2>Four Acts of the SKZ-Verse</h2>
+          </div>
+          <span class="badge badge-canon">MVs &amp; Trailers</span>
+        </div>
+        <div id="lore-timeline" class="timeline"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Across Every Era</span>
+            <h2>Character Lore &amp; Visual Motifs</h2>
+          </div>
+          <span class="badge badge-canon">District 9 → ODDINARY → HOP → THIS &amp; THAT</span>
+        </div>
+        <div id="lore-arcs" class="lore-arcs-grid"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Community Speculation</span>
+            <h2>Popular STAY Theories</h2>
+          </div>
+          <span class="badge badge-theory">Unconfirmed</span>
+        </div>
+        <div id="lore-theories" class="glossary-grid"></div>
+      </div>
+    </section>
+
+    <!-- MUSIC & MVS TAB -->
+    <section id="tab-music" class="tab-panel">
+      <div class="music-top">
+        <div>
+          <span class="eyebrow">RUN IT Setlist &amp; Video Hub</span>
+          <h1>Music, MVs &amp; Easter Eggs</h1>
+          <p class="lead">Check off tracks as you learn them and toggle MVs as you watch them. Every era highlights RUN IT tour staples, solo/unit videos, and lore callbacks.</p>
+        </div>
+        <div class="btn-row" style="margin-top:0;">
+          <a class="btn btn-primary" href="https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE" target="_blank" rel="noopener">Open on Spotify ↗</a>
+          <a class="btn" href="https://www.youtube.com/@StrayKids" target="_blank" rel="noopener">Official SKZ YouTube ↗</a>
+        </div>
+      </div>
+
+      <div class="filter-bar" id="era-filters">
+        <button class="pill active" data-era-filter="all">All Eras</button>
+        <button class="pill" data-era-filter="iam">Act I: Origin &amp; I am</button>
+        <button class="pill" data-era-filter="cle">Act II: Clé Trilogy</button>
+        <button class="pill" data-era-filter="golive">Act III: GO LIVE &amp; NOEASY</button>
+        <button class="pill" data-era-filter="oddinary">Act III: ODDINARY &amp; MAXIDENT</button>
+        <button class="pill" data-era-filter="fivestar">Act IV: 5-STAR &amp; ROCK-STAR</button>
+        <button class="pill" data-era-filter="atehop">Act IV: ATE, HOP &amp; dominATE</button>
+        <button class="pill" data-era-filter="karma26">Act IV: KARMA, DO IT &amp; THIS &amp; THAT</button>
+      </div>
+      <div class="filter-bar sub-filters">
+        <button class="pill" id="toggle-mv-only">Must-Watch MVs Only</button>
+        <button class="pill" id="toggle-lore-only">Lore &amp; Easter Eggs Only</button>
+      </div>
+
+      <div id="music-container"></div>
+    </section>
+
+    <!-- FANDOM & SKZOO TAB -->
+    <section id="tab-fandom" class="tab-panel">
+      <span class="eyebrow">STAY Culture &amp; Tour Survival</span>
+      <h1>Fandom Facts &amp; SKZOO</h1>
+      <p class="lead">Everything from official SKZOO animal avatars and iconic RACHA sub-units to concert traditions, SKZ CODE classics, and viral inside jokes.</p>
+
+      <div class="filter-bar" style="margin-top:24px;" id="fandom-filters">
+        <button class="pill active" data-fandom-filter="all">All Sections</button>
+        <button class="pill" data-fandom-filter="skzoo">SKZOO Mascots</button>
+        <button class="pill" data-fandom-filter="lines">RACHAs, Lines &amp; Duos</button>
+        <button class="pill" data-fandom-filter="concert">Concert Traditions</button>
+        <button class="pill" data-fandom-filter="jokes">Nicknames &amp; Inside Jokes</button>
+      </div>
+
+      <div class="section fandom-section" data-fandom-cat="skzoo" id="skzoo-section" style="margin-top:24px;">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Official Animal Avatars</span>
+            <h2>SKZOO Mascots</h2>
+          </div>
+        </div>
+        <div id="skzoo-grid" class="skzoo-grid"></div>
+      </div>
+
+      <div class="section fandom-section" data-fandom-cat="lines">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Official Sub-Units &amp; Iconic Combos</span>
+            <h2>RACHAs, Lines &amp; Duos</h2>
+          </div>
+        </div>
+        <div id="lines-grid" class="lines-grid"></div>
+      </div>
+
+      <div class="section fandom-section" data-fandom-cat="concert">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Live Show Essentials</span>
+            <h2>Concert Traditions</h2>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Essential Chants, Lightstick &amp; Live Rules</h3>
+          <ul class="spotlight-list" style="margin-top:12px;">
+            <li><strong>Official Greeting:</strong> “Step Out! Hello, we are Stray Kids!” (<em>Step Out! 안녕하세요, 스트레이 키즈입니다!</em>).</li>
+            <li><strong>The STAY Motto:</strong> Onstage call-and-response: Bang Chan calls <em>“Stray Kids everywhere all around the world!”</em> and the entire stadium roars back <em>“You make Stray Kids STAY!”</em> (Notice STAY comes from “Stray” minus the “r”—<em>Reason</em>!).</li>
+            <li><strong>Fanchant Order (Oldest to Youngest):</strong> Bang Chan → Lee Know → Changbin → Hyunjin → HAN → Felix → Seungmin → I.N.</li>
+            <li><strong>Nachimbong (나침봉) Lightstick:</strong> Stray Kids’ official compass-shaped lightstick (“Where Stray Kids go, STAY guides the way”). Version 2 features an OLED center display and Bluetooth arena sync.</li>
+            <li><strong>Encore Chaos &amp; “MIROH”:</strong> Never leave early—encores turn into full stadium cardio as SKZ sprint across barricades, launch water showers, and close with an earth-shaking jump-along to <em>MIROH</em>.</li>
+            <li><strong>Signature Audio Cues:</strong> Listen for Felix’s seismic bass lines (<em>“Cookin’ like a chef, I’m a 5-star Michelin”</em>), Changbin’s thunderous <em>“YOH!”</em> and speed-rap intros, Bang Chan’s Aussie ad-libs (<em>“Oi Felix!”</em>), and 3RACHA’s unmistakable “Mala Taste” (spicy, maximalist) beat drops.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section fandom-section" data-fandom-cat="jokes">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Chaos Offstage</span>
+            <h2>Member Nicknames, SKZ CODE &amp; Inside Jokes</h2>
+          </div>
+        </div>
+
+        <div id="nick-grid" class="nick-grid" style="margin-bottom:20px;"></div>
+
+        <div class="two-col">
+          <div class="card">
+            <h3>SKZ CODE &amp; Viral Variety Watchlist</h3>
+            <ul class="spotlight-list" style="margin-top:12px;">
+              <li><strong>SKZ Family Returns (SKZ CODE Ep. 39–40):</strong> The undefeated hall-of-fame Chuseok sitcom chaos—grandparents, rebellious kids, and unscripted improv mayhem (<a class="mv-link" href="https://www.youtube.com/watch?v=bhNiuiIMvFk" target="_blank" rel="noopener">Ep. 39 ↗</a> <a class="mv-link" href="https://www.youtube.com/watch?v=MtyFJteZUls" target="_blank" rel="noopener">Ep. 40 ↗</a>).</li>
+              <li><strong>Flying SKZ (SKZ CODE Ep. 13):</strong> Eight grown idols suspended upside-down in aerial yoga hammocks screaming for mercy (<a class="mv-link" href="https://www.youtube.com/watch?v=R9m47Lkimkg" target="_blank" rel="noopener">Watch ↗</a>).</li>
+              <li><strong>Go! Poolside SKZ (SKZ CODE Ep. 57–58):</strong> Summer pool-game chaos featuring relentless betrayals, belly-flops, and nonstop splashes (<a class="mv-link" href="https://www.youtube.com/watch?v=IH_rb9ftcdU" target="_blank" rel="noopener">Ep. 57 ↗</a> <a class="mv-link" href="https://www.youtube.com/watch?v=jTtX9SE3HgM" target="_blank" rel="noopener">Ep. 58 ↗</a>).</li>
+              <li><strong>Bedtime Bingo Hell (SKZ CODE Ep. 55–56):</strong> Pajama-clad chaos where Seungmin gets accused of rigging the bingo board and nobody gets to sleep (<a class="mv-link" href="https://www.youtube.com/watch?v=SpfOKtGMkxg" target="_blank" rel="noopener">Ep. 55 ↗</a> <a class="mv-link" href="https://www.youtube.com/watch?v=V67gFis5hq4" target="_blank" rel="noopener">Ep. 56 ↗</a>).</li>
+              <li><strong>Suspicious Lab (SKZ CODE Ep. 47–48):</strong> Absurd laboratory experiments testing member stamina, courage, and brain cells (<a class="mv-link" href="https://www.youtube.com/watch?v=STwgG2si9kQ" target="_blank" rel="noopener">Ep. 47 ↗</a> <a class="mv-link" href="https://www.youtube.com/watch?v=b-ztNXTxxLA" target="_blank" rel="noopener">Ep. 48 ↗</a>).</li>
+              <li><strong>DWAEKKI GYM (SKZ CODE Ep. 29–30):</strong> Personal trainer Changbin puts the entire crew through ruthless strength-training bootcamp (<a class="mv-link" href="https://www.youtube.com/watch?v=dO-_I1duiiw" target="_blank" rel="noopener">Ep. 29 ↗</a> <a class="mv-link" href="https://www.youtube.com/watch?v=hAAImUIEeUc" target="_blank" rel="noopener">Ep. 30 ↗</a>).</li>
+              <li><strong>Spring Check-up Day (SKZ CODE Ep. 95–96):</strong> 2026 health-checkup comedy gold—complete with sedation banter and wildly dramatic biological-age reveals (<a class="mv-link" href="https://www.youtube.com/watch?v=bhgNF1zQ4_M" target="_blank" rel="noopener">Ep. 95 ↗</a> <a class="mv-link" href="https://www.youtube.com/watch?v=cHkLEcHn-J4" target="_blank" rel="noopener">Ep. 96 ↗</a>).</li>
+              <li><strong>Hyunjin’s Cells (SKZ CODE Ep. 97–98):</strong> 2026 fan-favorite episode where the other seven members control Hyunjin’s every move like living brain cells (<a class="mv-link" href="https://www.youtube.com/watch?v=-q0I-4q4sjY" target="_blank" rel="noopener">Ep. 97 ↗</a> <a class="mv-link" href="https://www.youtube.com/watch?v=CWazz67xDHk" target="_blank" rel="noopener">Ep. 98 ↗</a>).</li>
+              <li><strong>SKZOO Performance Specials:</strong> Watch the boys perform full choreography inside giant SKZOO mascot suits for <em>Thunderous</em> (<a class="mv-link" href="https://www.youtube.com/watch?v=SDKIUVFAPDU" target="_blank" rel="noopener">Watch ↗</a>) and <em>S-Class</em> (<a class="mv-link" href="https://www.youtube.com/watch?v=6hdaC0rlt9A" target="_blank" rel="noopener">Watch ↗</a>).</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Hall-of-Fame Quotes &amp; Viral STAY Memes</h3>
+            <ul class="spotlight-list" style="margin-top:12px;">
+              <li><strong>Bang Chan:</strong> <em>“I’m FOIVE!”</em> (eternal Aussie accent meme), <em>“You know what else is big? …My feet!”</em>, and hosting 200+ late-night comfort streams on <em>Chan’s Room</em>.</li>
+              <li><strong>Lee Know:</strong> <em>“ICE CREAM!!!”</em> (<a class="mv-link" href="https://www.youtube.com/watch?v=FB_0NnUDCsU" target="_blank" rel="noopener">Clip ↗</a>), threatening misbehaving members with <em>“180 degrees in the air fryer for 20 minutes,”</em> and his iconic <em>“You know, I know, Lee Know”</em> deadpan delivery.</li>
+              <li><strong>Changbin:</strong> <em>“Jutdae (줏대 — Principles)!”</em> (his viral Samsung/variety catchphrase about never wavering), <em>“YOH!”</em>, and insisting DWAEKKI is “99% rabbit, 1% pig.”</li>
+              <li><strong>Hyunjin:</strong> <em>“Americano joha joha”</em> (singing a whole improvised jingle about iced coffee), <em>“Your behavior is so ugh!”</em>, and dramatic <em>“Nyeongan!”</em> reactions.</li>
+              <li><strong>HAN:</strong> <em>“Jeogiyo noona, hogsi namjachingu isseoyo?”</em> (“Excuse me noona, do you have a boyfriend?”), stuffed-cheek quokka eating habits, and effortlessly writing entire hooks in 15 minutes.</li>
+              <li><strong>Felix:</strong> <em>“Cookin’ like a chef, I’m a 5-star Michelin”</em> (the line that turned thousands into STAY overnight), <em>“Oi Felix, come here bro!”</em>, and being lovingly teased with his Korean name <em>Yongbok-ie</em>.</li>
+              <li><strong>Seungmin:</strong> <em>“Seungmin in the building!”</em>, playfully roasting Bang Chan at every possible opening, and pulling off savage one-liners with the most innocent puppy smile in K-pop.</li>
+              <li><strong>I.N:</strong> Starring in his own flex anthem <em>Maknae On Top</em> (feat. Bang Chan &amp; Changbin — <a class="mv-link" href="https://www.youtube.com/watch?v=SjKARrJwqzE" target="_blank" rel="noopener">Watch ↗</a>), his infectious dolphin laugh, and reminding everyone the youngest runs the group.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="toast" class="toast">Copied to clipboard</div>
+
+  <script src="data.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
