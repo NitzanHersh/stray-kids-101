@@ -532,17 +532,114 @@ window.SKZ_DATA = {
   ],
 
   lines: [
-    { name: '3RACHA (Producing Trio)', members: ['bangchan', 'changbin', 'han'], desc: 'Stray Kids’ official in-house songwriting and production engine—CB97 (Bang Chan), SPEARB (Changbin), and J.ONE (HAN) write and produce virtually the entire discography.' },
-    { name: 'DANCERACHA', members: ['leeknow', 'hyunjin', 'felix'], desc: 'Stray Kids’ official main performance trio uniting Lee Know’s technical precision, Hyunjin’s theatrical flair, and Felix’s razor-sharp impact (also famous for their unit track “TASTE”).' },
-    { name: 'VOCALRACHA', members: ['seungmin', 'in'], desc: 'The vocal heart of Stray Kids—Seungmin’s crystalline clarity and I.N’s bright, emotive tone shine on ballads like “Can’t Stop” and “My Universe.”' },
-    { name: 'Aussie Line', members: ['bangchan', 'felix'], desc: 'Both raised in Sydney, Australia; effortlessly switch into thick Aussie banter onstage (“Oi Felix!”) and radiate sibling-level comfort.' },
-    { name: '00z (2000 Line)', members: ['hyunjin', 'han', 'felix', 'seungmin'], desc: 'All four members born in 2000—making up half the group and fueling peak chaotic same-age friendship across SKZ CODE and RACHA LOG.' },
-    { name: 'Sunshine Twins (HaLix)', members: ['han', 'felix'], desc: 'Born just one day apart (Sep 14 & Sep 15, 2000)! Famous for twin-telepathy energy and their explosive Mixtape : dominATE duet “Truman.”' },
-    { name: 'MinSung', members: ['leeknow', 'han'], desc: 'Iconic soulmate duo whose unstoppable comedic chemistry, gentle loyalty, and SKZ-RECORD duet “Want so BAD” are peak STAY lore.' },
-    { name: 'HyunLix', members: ['hyunjin', 'felix'], desc: 'Two-thirds of DANCERACHA and global fashion icons known for effortless visual chemistry and deep emotional support.' },
-    { name: 'ChanJin (Bang Chan & Hyunjin)', members: ['bangchan', 'hyunjin'], desc: 'The theatrical mastermind duo behind two of Stray Kids’ most dramatic, high-tension unit videos: “Red Lights” (2021) and “ESCAPE” (2025).' },
-    { name: '2Min (Divorceez)', members: ['leeknow', 'seungmin'], desc: 'Deadpan bickering royalty who constantly pretend to roast each other—then melt hearts together on their 2025 duet “CINEMA.”' },
-    { name: 'ChangLix (BinLix)', members: ['changbin', 'felix'], desc: 'The ultimate soft-vs-loud duo behind “Because (좋으니까)”—where gym-bro Changbin turns into a marshmallow the second Felix smiles.' },
-    { name: 'PaboRACHA (Silly Trio)', members: ['leeknow', 'hyunjin', 'han'], desc: 'Self-proclaimed (and lovingly teased) comedy trio responsible for some of the most unhinged laughs in SKZ CODE history.' }
+    {
+      name: '3RACHA (Producing Trio)',
+      members: ['bangchan', 'changbin', 'han'],
+      desc: 'Stray Kids’ official in-house songwriting and production engine—CB97 (Bang Chan), SPEARB (Changbin), and J.ONE (HAN) write and produce virtually the entire discography.',
+      clips: [
+        { label: '3RACHA Audio', url: 'https://www.youtube.com/watch?v=sZtkXn_-Kws' },
+        { label: '3RACHA Session #1', url: 'https://www.youtube.com/watch?v=EsRe1HOD2e0' }
+      ]
+    },
+    {
+      name: 'DANCERACHA',
+      members: ['leeknow', 'hyunjin', 'felix'],
+      desc: 'Stray Kids’ official main performance trio uniting Lee Know’s technical precision, Hyunjin’s theatrical flair, and Felix’s razor-sharp impact (also famous for their unit track “TASTE”).',
+      clips: [
+        { label: 'TASTE Live Stage', url: 'https://www.youtube.com/watch?v=OHVtvyiNPM8' },
+        { label: 'TASTE Unveil', url: 'https://www.youtube.com/watch?v=DgZ-1XCgKiY' }
+      ]
+    },
+    {
+      name: 'VOCALRACHA',
+      members: ['seungmin', 'in'],
+      desc: 'The vocal heart of Stray Kids—Seungmin’s crystalline clarity and I.N’s bright, emotive tone shine on ballads like “Can’t Stop” and “My Universe.”',
+      clips: [
+        { label: 'Can’t Stop Audio', url: 'https://www.youtube.com/watch?v=iI2v-CXKXU4' },
+        { label: 'My Universe Audio', url: 'https://www.youtube.com/watch?v=FyH3PqBQY3Y' },
+        { label: '2 Kids Room 2025', url: 'https://www.youtube.com/watch?v=Im2RQz0OWiU' }
+      ]
+    },
+    {
+      name: 'Aussie Line',
+      members: ['bangchan', 'felix'],
+      desc: 'Both raised in Sydney, Australia; effortlessly switch into thick Aussie banter onstage (“Oi Felix!”) and radiate sibling-level comfort.',
+      clips: [
+        { label: 'Oi Felix! Clip', url: 'https://www.youtube.com/watch?v=lRjs7hyS3QI' },
+        { label: '2 Kids Room', url: 'https://www.youtube.com/watch?v=uUCaddXwEY0' }
+      ]
+    },
+    {
+      name: '00z (2000 Line)',
+      members: ['hyunjin', 'han', 'felix', 'seungmin'],
+      desc: 'All four members born in 2000—making up half the group and fueling peak chaotic same-age friendship across SKZ CODE and RACHA LOG.',
+      clips: [
+        { label: 'RACHA LOG Ep.08', url: 'https://www.youtube.com/watch?v=d70IiRMrhtU' },
+        { label: '2 Kids Room: Felix×Seungmin', url: 'https://www.youtube.com/watch?v=3DwJm-NzIpM' }
+      ]
+    },
+    {
+      name: 'Sunshine Twins (HaLix)',
+      members: ['han', 'felix'],
+      desc: 'Born just one day apart (Sep 14 & Sep 15, 2000)! Famous for twin-telepathy energy and their explosive Mixtape : dominATE duet “Truman.”',
+      clips: [
+        { label: 'Truman MV', url: 'https://www.youtube.com/watch?v=diMyNjWyDW8' },
+        { label: '2 Kids Room', url: 'https://www.youtube.com/watch?v=KsgiLKxeJ2g' }
+      ]
+    },
+    {
+      name: 'MinSung',
+      members: ['leeknow', 'han'],
+      desc: 'Iconic soulmate duo whose unstoppable comedic chemistry, gentle loyalty, and SKZ-RECORD duet “Want so BAD” are peak STAY lore.',
+      clips: [
+        { label: 'Want so BAD', url: 'https://www.youtube.com/watch?v=jbgwkgVW3HQ' },
+        { label: '2 Kids Room', url: 'https://www.youtube.com/watch?v=NvQwN7LVN3A' }
+      ]
+    },
+    {
+      name: 'HyunLix',
+      members: ['hyunjin', 'felix'],
+      desc: 'Two-thirds of DANCERACHA and global fashion icons known for effortless visual chemistry and deep emotional support.',
+      clips: [
+        { label: '2 Kids Room Ep.01', url: 'https://www.youtube.com/watch?v=9OkRAef4ejQ' },
+        { label: 'Two Kids Room Vol.3', url: 'https://www.youtube.com/watch?v=IJItrfCMU30' }
+      ]
+    },
+    {
+      name: 'ChanJin (Bang Chan & Hyunjin)',
+      members: ['bangchan', 'hyunjin'],
+      desc: 'The theatrical mastermind duo behind two of Stray Kids’ most dramatic, high-tension unit videos: “Red Lights” (2021) and “ESCAPE” (2025).',
+      clips: [
+        { label: 'Red Lights MV', url: 'https://www.youtube.com/watch?v=k8Y6ZTjmCXs' },
+        { label: 'ESCAPE MV', url: 'https://www.youtube.com/watch?v=LvCmsOWPwKA' }
+      ]
+    },
+    {
+      name: '2Min (Divorceez)',
+      members: ['leeknow', 'seungmin'],
+      desc: 'Deadpan bickering royalty who constantly pretend to roast each other—then melt hearts together on their 2025 duet “CINEMA.”',
+      clips: [
+        { label: 'CINEMA MV', url: 'https://www.youtube.com/watch?v=G4CAFJ5mLXU' },
+        { label: '2 Kids Room 2025', url: 'https://www.youtube.com/watch?v=9bHJc5Hv9Vw' }
+      ]
+    },
+    {
+      name: 'ChangLix (BinLix)',
+      members: ['changbin', 'felix'],
+      desc: 'The ultimate soft-vs-loud duo behind “Because (좋으니까)”—where gym-bro Changbin turns into a marshmallow the second Felix smiles.',
+      clips: [
+        { label: 'Because (좋으니까)', url: 'https://www.youtube.com/watch?v=2pPU1uEgBaU' },
+        { label: '2 Kids Show Ep.04', url: 'https://www.youtube.com/watch?v=U7d5NK0K1fY' }
+      ]
+    },
+    {
+      name: 'PaboRACHA (Silly Trio)',
+      members: ['leeknow', 'hyunjin', 'han'],
+      desc: 'Self-proclaimed (and lovingly teased) comedy trio responsible for some of the most unhinged laughs in SKZ CODE history.',
+      clips: [
+        { label: 'RACHA LOG Ep.12', url: 'https://www.youtube.com/watch?v=iTF3ayg_eis' },
+        { label: 'Chaos Compilation', url: 'https://www.youtube.com/watch?v=CovUZbczPLc' }
+      ]
+    }
   ]
 };

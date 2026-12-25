@@ -519,6 +519,11 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
         </div>
         <p class="muted-sm">${linkMemberMentions(l.desc)}</p>
+        ${l.clips && l.clips.length ? `
+          <div class="line-clips">
+            ${l.clips.map(c => `<a class="mv-link" href="${c.url}" target="_blank" rel="noopener">${c.label} ↗</a>`).join('')}
+          </div>
+        ` : ''}
       </div>
     `).join('');
 

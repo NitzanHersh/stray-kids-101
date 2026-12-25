@@ -1286,9 +1286,16 @@ h3 {
 .spotlight-list li {
   padding-bottom: 8px;
   border-bottom: 1px dashed var(--rule);
+  line-height: 1.6;
 }
 .spotlight-list li:last-child { padding-bottom: 0; border-bottom: none; }
 .spotlight-list li strong { color: var(--ink); }
+.spotlight-list .mv-link {
+  padding: 2px 8px;
+  font-size: 0.69rem;
+  margin: 2px 1px;
+  vertical-align: baseline;
+}
 
 .skzoo-grid {
   display: grid;
@@ -1360,6 +1367,18 @@ h3 {
   display: flex;
   flex-direction: column;
   gap: 10px;
+}
+.line-clips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px dashed var(--rule);
+}
+.line-clips .mv-link {
+  padding: 4px 9px;
+  font-size: 0.7rem;
 }
 
 .avatar-stack { display: flex; align-items: center; }
