@@ -1,19 +1,20 @@
 :root {
   --paper: #F3EFE6;
-  --paper-deep: #E8E2D4;
-  --card: #FAF8F2;
+  --paper-deep: #E6E2D8;
+  --card: #FAF8F3;
   --card-hover: #FFFFFF;
-  --ink: #0E0E10;
-  --ink-soft: #262522;
-  --ink-muted: #4D4A43;
-  --ink-dim: #767168;
-  --rule: rgba(14, 14, 16, 0.16);
-  --rule-strong: #0E0E10;
+  --ink: #2D3138;
+  --ink-soft: #434852;
+  --ink-muted: #595F6A;
+  --ink-dim: #787E89;
+  --graphite-deep: #24282E;
+  --rule: rgba(45, 49, 56, 0.16);
+  --rule-strong: #2D3138;
   --stamp: #C81E1E;
   --stamp-dark: #9B1414;
   --stamp-tint: #FDECEC;
   --ochre: #F3D34A;
-  --ochre-tint: #FDF7DC;
+  --ochre-tint: #FDF6D8;
   --sage-tint: #E5F4EC;
   --sage-ink: #115E3B;
   --sky-tint: #E6F2FA;
@@ -356,7 +357,7 @@ h3 {
 }
 
 .hero-card .lead {
-  color: #D6D1C6;
+  color: #D5D9E0;
   font-size: 0.96rem;
 }
 .hero-card .lead strong { color: #FFFFFF; }
@@ -443,7 +444,7 @@ h3 {
   font-family: var(--font-mono);
   font-size: 0.6rem;
   letter-spacing: 0.14em;
-  color: #D6D1C6;
+  color: #D5D9E0;
 }
 
 .ticket-meters {
@@ -566,7 +567,7 @@ h3 {
   border-radius: 2px;
   background: var(--paper-deep);
   color: var(--ink);
-  border: 1px solid rgba(14, 14, 16, 0.35);
+  border: 1px solid rgba(45, 49, 56, 0.35);
 }
 .badge-canon { background: var(--sage-tint); color: var(--sage-ink); border-color: rgba(17, 94, 59, 0.35); }
 .badge-theory { background: var(--ochre-tint); color: #713F12; border-color: rgba(161, 98, 7, 0.42); }
@@ -601,7 +602,7 @@ h3 {
 .member-photo-wrap {
   position: relative;
   aspect-ratio: 4 / 4.25;
-  background: #1A1A1E;
+  background: var(--graphite-deep);
   overflow: hidden;
   border-bottom: 1.5px solid var(--ink);
 }
@@ -639,8 +640,8 @@ h3 {
   font-family: var(--font-display);
   font-size: 2.5rem;
   font-weight: 700;
-  color: #D6D1C6;
-  background: #16161A;
+  color: #D5D9E0;
+  background: var(--graphite-deep);
 }
 
 .member-skzoo-chip {
@@ -671,7 +672,7 @@ h3 {
   border-radius: 50%;
   object-fit: contain;
   padding: 2px;
-  background: #151519;
+  background: var(--graphite-deep);
   border: 1px solid var(--ink);
   display: block;
 }
@@ -913,7 +914,7 @@ h3 {
   overflow: hidden;
   flex-shrink: 0;
   border: 1.5px solid var(--ink);
-  background: #1A1A1E;
+  background: var(--graphite-deep);
 }
 .lore-arc-av img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .lore-arc-rows { display: flex; flex-direction: column; gap: 9px; font-size: 0.84rem; color: var(--ink-muted); }
@@ -989,7 +990,7 @@ h3 {
   margin-bottom: 8px;
 }
 .setlist-banner-title h2 { margin-bottom: 0; font-size: 1.65rem; color: var(--card); }
-.setlist-banner .muted-sm { color: #D6D1C6; }
+.setlist-banner .muted-sm { color: #D5D9E0; }
 .setlist-banner-meta {
   display: flex;
   flex-wrap: wrap;
@@ -1077,7 +1078,7 @@ h3 {
   font-family: var(--font-mono);
   font-size: 0.7rem;
   font-weight: 600;
-  color: #D6D1C6;
+  color: #D5D9E0;
 }
 
 /* Ticket-Stub Track Rows */
@@ -1149,7 +1150,7 @@ h3 {
   content: '';
   flex: 1;
   height: 1px;
-  border-top: 1.5px dashed rgba(14, 14, 16, 0.35);
+  border-top: 1.5px dashed rgba(45, 49, 56, 0.35);
 }
 .stage-cue:last-child { border-bottom: none; }
 
@@ -1193,7 +1194,7 @@ h3 {
   padding: 8px 12px;
   border-radius: var(--radius-sm);
   background: var(--ochre-tint);
-  border: 1px solid rgba(14, 14, 16, 0.25);
+  border: 1px solid rgba(45, 49, 56, 0.25);
   border-left: 3.5px solid var(--ink);
   font-size: 0.81rem;
   line-height: 1.5;
@@ -1317,7 +1318,7 @@ h3 {
   width: 118px;
   height: 118px;
   border-radius: 14px;
-  background: #151519;
+  background: var(--graphite-deep);
   border: 2px solid var(--ink);
   overflow: hidden;
   padding: 6px;
@@ -1369,7 +1370,7 @@ h3 {
   border: 2px solid var(--ink);
   margin-left: -8px;
   overflow: hidden;
-  background: #1A1A1E;
+  background: var(--graphite-deep);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1398,7 +1399,7 @@ h3 {
   border-radius: 50%;
   overflow: hidden;
   flex-shrink: 0;
-  background: #1A1A1E;
+  background: var(--graphite-deep);
   border: 1.5px solid var(--ink);
   display: flex;
   align-items: center;
@@ -1501,7 +1502,7 @@ h3 {
   object-fit: cover;
   object-position: top center;
   flex-shrink: 0;
-  background: #1A1A1E;
+  background: var(--graphite-deep);
   border: 1.5px solid var(--ink);
 }
 .mt-title-row {
@@ -1559,7 +1560,7 @@ h3 {
   border-radius: 50%;
   object-fit: contain;
   padding: 2px;
-  background: #151519;
+  background: var(--graphite-deep);
   border: 1px solid var(--ink);
 }
 
